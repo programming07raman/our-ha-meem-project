@@ -1,0 +1,39 @@
+.header{
+    height: 300px;
+    /* background-repeat: no-repeat; */
+    background-position:bottom;
+    /* background-color: bisque; */
+    /* background-image: url('AI\ PICTURE.jpg'); */
+    background-image: url('../hameem\ \(2\).jpg');
+    /* background-image: url('../styles/AI\ PICTURE.jpg'); */
+    /* background-repeat: repeat-x; */
+    /* background-repeat: repeat-y; */
+    /* background-size: cover; */
+    /* background-size: contain; */
+    background-size: 500px;
+
+}
+h3{
+    font-size: 30px;
+    text-decoration: overline;
+    font-family: 'Courier New', Courier, monospace;
+}
+.blog{
+    margin: 40px;
+    padding: 20px;
+    border: 10px solid green;
+    box-shadow: 10px 10px 20px orange;
+
+}
+.second{
+    /* display: none; */
+    /* visibility: hidden; */
+}
+.ispa{
+    border: 2px solid purple;
+    /* display: block; */
+}
+.lorem{
+    border:  2px solid  orangered;
+    display: block;
+}
